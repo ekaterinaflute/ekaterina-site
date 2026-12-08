@@ -587,10 +587,14 @@
       }
 
       .hero h1 {
-        max-width: 16ch;
+        max-width: 100%;
         font-size: clamp(48px, 6.6vw, 78px);
         line-height: 1.04;
-        text-wrap: balance;
+      }
+
+      .hero-surname {
+        display: block;
+        white-space: nowrap;
       }
 
       .section {
@@ -643,7 +647,7 @@
 <header class="hero">
   <div class="hero-inner">
     <div class="hero-content">
-      <h1>Екатерина Корнишина-Браунфельд</h1>
+      <h1>Екатерина <span class="hero-surname">Корнишина-Браунфельд</span></h1>
     </div>
   </div>
 </header>
