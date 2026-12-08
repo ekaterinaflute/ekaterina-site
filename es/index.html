@@ -567,8 +567,64 @@
         overflow-x: auto;
         gap: 20px;
       }
-}   
-    
+}
+
+    @media (min-width: 744px) and (max-width: 1370px) {
+      :root {
+        --text-width: 65ch;
+      }
+
+      .wrap {
+        padding-inline: clamp(36px, 5vw, 64px);
+      }
+
+      .hero {
+        min-height: 84svh;
+        background-position: center, center 42%;
+      }
+
+      .hero-inner {
+        padding: 0 clamp(36px, 5vw, 64px) 48px;
+      }
+
+      .hero-content {
+        max-width: var(--max);
+      }
+
+      .hero h1 {
+        max-width: 16ch;
+        font-size: clamp(48px, 6.6vw, 78px);
+        line-height: 1.04;
+        text-wrap: balance;
+      }
+
+      .section {
+        padding-block: 48px;
+        scroll-margin-top: 120px;
+      }
+
+      #about .bio,
+      #biography .bio,
+      .programmes-intro,
+      .programme-block {
+        font-size: 18px;
+        line-height: 1.7;
+      }
+
+      .nav-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px 20px;
+        overflow-x: visible;
+      }
+    }
+
+    @media (min-width: 744px) and (max-width: 1370px) and (orientation: landscape) {
+      .hero {
+        min-height: 88svh;
+        background-position: center, center 35%;
+      }
+    }
   </style>
 </head>
 <body>
